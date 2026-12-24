@@ -112,6 +112,6 @@
 
 
 // 3. Create a constructor function named Car that accepts brand and model, then create two car objects using it.
-function car(brand,model){
+// function car(brand,model){
     
-}
+// }

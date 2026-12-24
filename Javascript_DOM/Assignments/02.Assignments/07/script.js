@@ -15,7 +15,7 @@ btn.addEventListener("click",function(){
 
 function displayTodo(){
     list.innerHTML = ""
-    for(let i=0; i<=arr.length; i++){
+    for(let i=0; i<=arr.length-1; i++){
         let li = document.createElement("li")
         li.innerHTML = `<p> ${arr[i]} </p>`
         list.append(li)
